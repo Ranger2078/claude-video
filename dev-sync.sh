@@ -84,4 +84,4 @@ rsync -a ${DRY_RUN[@]+"${DRY_RUN[@]}"} \
   --exclude 'dev-sync.sh' \
   "$REPO_ROOT/" "$DEST/"
 
-echo "done ."
+echo "doneee."

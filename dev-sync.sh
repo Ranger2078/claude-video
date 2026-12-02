@@ -70,7 +70,7 @@ echo
 # Mirror shipped files only. Dev-only artifacts and runtime state are excluded.
 # No --delete: the cache holds runtime state (.in_use/) we must not touch.
 rsync -a ${DRY_RUN[@]+"${DRY_RUN[@]}"} \
-  --exclude '.git/' \
+  --exclude '.gi t/' \
   --exclude '.venv/' \
   --exclude '.pytest_cache/' \
   --exclude '__pycache__/' \
